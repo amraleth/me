@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@source "../*.html";
+
+@layer base {
+  a { @apply text-blue-700 underline hover:text-blue-900; }
+}
